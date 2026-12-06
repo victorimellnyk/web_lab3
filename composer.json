@@ -1,0 +1,7 @@
+{
+  "name": "web-lab3/veria-api",
+  "description": "Smoke-тест API VERIA Beauty Studio",
+  "scripts": {
+    "test": "php tests/smoke.php"
+  }
+}
